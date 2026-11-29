@@ -263,5 +263,25 @@
     "officialLink": "https://www.masanmarathon.or.kr/",
     "linkType": "official",
     "source": "주최 3·15마라톤 공식 홈페이지(전년도 대회 공식 링크 기준, 34회 페이지 미확인) · 확인 2026-11-26"
+  },
+  {
+    "title": "사바스티안 사웨 초청기념 월드레코드 마라톤축제",
+    "run": "2026-12-05",
+    "start": "2026-08-31",
+    "end": "2026-09-20",
+    "officialLink": "https://mara1080.com/event/ccf77de8-1b14-4170-afcb-c2eeaee1a78d",
+    "registrationUrl": "https://mara1080.com/event/ccf77de8-1b14-4170-afcb-c2eeaee1a78d/registration/apply",
+    "linkType": "apply",
+    "source": "주최 전국마라톤협회 대회 페이지 mara1080.com · 접수기간 2026-08-31~09-20 러닝위키 대회 안내 단서(공식 미검증) · 확인 2026-11-30"
+  },
+  {
+    "title": "2026 슬로우런마라톤(a.k.a. 동계훈련)",
+    "run": "2026-12-20",
+    "start": "2026-09-20",
+    "end": "2026-11-30",
+    "officialLink": "http://slowrun.kr/",
+    "registrationUrl": "https://slowrun.cafe24.com/",
+    "linkType": "apply",
+    "source": "주최 마포공동체라디오 공식 홈페이지 slowrun.kr · 접수기간 러닝위키 대회 안내 단서(공식 미검증) · 확인 2026-11-30"
   }
 ]
