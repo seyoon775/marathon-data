@@ -299,5 +299,14 @@
     "registrationUrl": "https://kdjrun.kr/join/register.asp",
     "linkType": "apply",
     "source": "공식 홈페이지 kdjrun.kr 참가신청 페이지(마감 2027-03-21) · 확인 2026-12-03"
+  },
+  {
+    "title": "BEATEMPO KOREA 2026 비템포런(150 RUN)",
+    "run": "2026-12-25",
+    "registrationStatus": "closed",
+    "statusVerifiedAt": "2026-12-07T05:20:00+09:00",
+    "statusSourceUrl": "https://nol.yanolja.com/ticket/products/26016212",
+    "badgeText": "접수마감",
+    "source": "공식 판매처 NOL 티켓 상품 페이지 '판매가 종료되었어요' 확인 2026-12-07 · 킨텍스 발표(경인뉴스 보도)"
   }
 ]
