@@ -308,5 +308,14 @@
     "statusSourceUrl": "https://nol.yanolja.com/ticket/products/26016212",
     "badgeText": "접수마감",
     "source": "공식 판매처 NOL 티켓 상품 페이지 '판매가 종료되었어요' 확인 2026-12-07 · 킨텍스 발표(경인뉴스 보도)"
+  },
+  {
+    "title": "2027 대구마라톤",
+    "run": "2027-02-28",
+    "registrationStatus": "upcoming",
+    "statusVerifiedAt": "2026-12-17T05:10:00+09:00",
+    "statusSourceUrl": "https://www.etoday.co.kr/news/view/2660867",
+    "badgeText": "",
+    "source": "대구시 발표 3차 최종접수 12.22(전 종목, 취소·환불 잔여분) https://www.etoday.co.kr/news/view/2660867 · https://incheon.thesegye.com/news/view/1065583326893341 확인 2026-12-17"
   }
 ]
