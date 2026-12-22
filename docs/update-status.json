@@ -6,10 +6,10 @@
   "feed_failures": [],
   "status_override_rows": 38,
   "verified_open_count": 0,
-  "need_verification_count": 55,
-  "date_window_count": 36,
+  "need_verification_count": 54,
+  "date_window_count": 35,
   "data_source_feed_enabled": false,
   "not_live_status_monitoring": true,
-  "checkedAt": "2026-12-22T03:56:07+00:00",
+  "checkedAt": "2026-12-22T17:58:37+00:00",
   "event_count": 475
 }
