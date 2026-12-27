@@ -1,15 +1,15 @@
 {
   "base_rows": 397,
-  "manual_rows": 95,
+  "manual_rows": 103,
   "feed_rows": 0,
   "feed_success": 0,
   "feed_failures": [],
   "status_override_rows": 38,
   "verified_open_count": 0,
-  "need_verification_count": 64,
-  "date_window_count": 46,
+  "need_verification_count": 69,
+  "date_window_count": 48,
   "data_source_feed_enabled": false,
   "not_live_status_monitoring": true,
-  "checkedAt": "2026-12-27T17:23:00+00:00",
-  "event_count": 492
+  "checkedAt": "2026-12-27T19:58:00+00:00",
+  "event_count": 500
 }
